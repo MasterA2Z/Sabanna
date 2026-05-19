@@ -56,10 +56,6 @@ https://templatemo.com/tm-603-nexaverse
         </div>
         
         
-        
-        
-        
-        
 
         <!-- Menu Grid -->
         <div class="menu-grid" id="menuGrid">
@@ -647,16 +643,216 @@ https://templatemo.com/tm-603-nexaverse
                 </div>
 
                 <div class="about-content">
-                    <div class="about-text">
-                        <h3>Pioneering Digital Innovation</h3>
-                        <p>Founded in 2020, NexaVerse has grown from a small team of passionate developers into a leading digital agency. We believe in pushing boundaries and creating solutions that make a real difference.</p>
-                        <p>Our diverse team brings together expertise from design, development, AI, and strategy to deliver holistic solutions that drive business growth and user engagement.</p>
-                        <p>We're not just building products – we're shaping the future of digital experiences.</p>
-                        <p>Discover AI-optimized web templates from <a href="https://templatemo.com" rel="nofollow" target="_blank">TemplateMo</a>. Maximize efficiency with the timer platform at <a href="https://timermo.com" rel="nofollow" target="_blank">TimerMo</a>. Design like a pro using vector stickers from <a href="https://www.vectorsticker.com" rel="nofollow" target="_blank">VectorSticker</a>.</p>
-                    </div>
-                    <div class="about-image">
-                        <img src="images/about-our-team.jpg" alt="Our Team">
-                    </div>
+                    <!--<div class="about-text">-->
+                    <!--    <h3>Pioneering Digital Innovation</h3>-->
+                    <!--    <p>Founded in 2020, NexaVerse has grown from a small team of passionate developers into a leading digital agency. We believe in pushing boundaries and creating solutions that make a real difference.</p>-->
+                    <!--    <p>Our diverse team brings together expertise from design, development, AI, and strategy to deliver holistic solutions that drive business growth and user engagement.</p>-->
+                    <!--    <p>We're not just building products – we're shaping the future of digital experiences.</p>-->
+                    <!--    <p>Discover AI-optimized web templates from <a href="https://templatemo.com" rel="nofollow" target="_blank">TemplateMo</a>. Maximize efficiency with the timer platform at <a href="https://timermo.com" rel="nofollow" target="_blank">TimerMo</a>. Design like a pro using vector stickers from <a href="https://www.vectorsticker.com" rel="nofollow" target="_blank">VectorSticker</a>.</p>-->
+                    <!--</div>-->
+                    <!--<div class="about-image">-->
+                    <!--    <img src="images/about-our-team.jpg" alt="Our Team">-->
+                    <!--</div>-->
+                            <!-- =========================
+   SABANNA SMALL BIO SECTION
+========================= -->
+
+<section class="sabanna-bio">
+
+  <div class="bio-container">
+
+    <span class="bio-tag">
+      Kannada Educator • Influencer • Motivator
+    </span>
+
+    <h1>
+      Hi, I'm <span>Sabanna</span>
+    </h1>
+
+    <p>
+      Helping Kannada people and students learn new things,
+      stay motivated, and grow in life through educational
+      and inspiring content.
+    </p>
+
+    <div class="bio-buttons">
+
+      <a href="https://youtube.com/@sabanna_master?si=dWwSZHt8OfBy2EsC"
+         target="_blank"
+         class="youtube-btn">
+        ▶ YouTube
+      </a>
+
+      <a href="https://www.instagram.com/sabanna_kannadiga/"
+         target="_blank"
+         class="instagram-btn">
+        📸 Instagram
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ========= ELITE 16:9 PREMIUM SLIDER ========= -->
+
+<div class="elite-slider">
+
+  <img class="elite-slide active"
+    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop">
+
+  <img class="elite-slide"
+    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600&auto=format&fit=crop">
+
+  <img class="elite-slide"
+    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop">
+
+  <img class="elite-slide"
+    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop">
+
+  <img class="elite-slide"
+    src="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1600&auto=format&fit=crop">
+
+  <img class="elite-slide"
+    src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1600&auto=format&fit=crop">
+
+  <!-- glow overlay -->
+  <div class="elite-overlay"></div>
+
+</div>
+
+<style>
+
+/* ========= 16:9 CONTAINER ========= */
+
+.elite-slider{
+  position:relative;
+  width:100%;
+  max-width:1200px;
+  margin:auto;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  border-radius:28px;
+  background:#000;
+  box-shadow:0 30px 100px rgba(0,0,0,0.7);
+}
+
+/* animated glowing border */
+.elite-slider::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:28px;
+  padding:2px;
+  background:linear-gradient(120deg,#ff0000,#ffcc00,#00c3ff,#833ab4,#ff0000);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation:borderGlow 5s linear infinite;
+  z-index:5;
+}
+
+@keyframes borderGlow{
+  0%{filter:hue-rotate(0deg);}
+  100%{filter:hue-rotate(360deg);}
+}
+
+/* ========= SLIDES ========= */
+
+.elite-slide{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transform:scale(1.2) translateY(10px);
+  transition:all 1.6s ease;
+  filter:brightness(0.75) contrast(1.15);
+}
+
+.elite-slide.active{
+  opacity:1;
+  transform:scale(1) translateY(0);
+  z-index:2;
+}
+
+/* soft cinematic overlay */
+.elite-overlay{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.6) 100%),
+    linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.2));
+  z-index:3;
+}
+
+/* floating light effect */
+.elite-slider::after{
+  content:"";
+  position:absolute;
+  width:200%;
+  height:200%;
+  top:-50%;
+  left:-50%;
+  background:radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 60%);
+  animation:floatLight 8s infinite linear;
+  z-index:1;
+}
+
+@keyframes floatLight{
+  0%{transform:rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+
+/* ========= MOBILE ========= */
+
+@media(max-width:768px){
+  .elite-slider{
+    border-radius:18px;
+  }
+}
+
+@media(max-width:480px){
+  .elite-slider{
+    border-radius:14px;
+  }
+}
+
+</style>
+
+<script>
+
+window.addEventListener("DOMContentLoaded", function(){
+
+  let i = 0;
+  const slides = document.querySelectorAll(".elite-slide");
+
+  function nextSlide(){
+
+    slides.forEach(s => s.classList.remove("active"));
+
+    i = (i + 1) % slides.length;
+
+    slides[i].classList.add("active");
+
+  }
+
+  nextSlide();
+  setInterval(nextSlide, 2800);
+
+});
+
+</script>
+
+
+<style>
+
+
+
+</style>
                 </div>
             </div>
 
